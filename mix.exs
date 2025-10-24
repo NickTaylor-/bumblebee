@@ -90,6 +90,7 @@ defmodule Bumblebee.MixProject do
           Bumblebee.Text.Blenderbot,
           Bumblebee.Text.BlipText,
           Bumblebee.Text.ClipText,
+          Bumblebee.Text.Deberta,
           Bumblebee.Text.Distilbert,
           Bumblebee.Text.Gemma,
           Bumblebee.Text.Gpt2,
